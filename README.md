@@ -10,11 +10,17 @@ This is an offline preview from the sealed **2026-11-14 DefiLlama snapshot**, no
 
 The base scenario multiplies TVL by a blended peer market-cap/TVL ratio and explicit seven-day and tracking-age factors. The low/high numbers use different peer quantiles; they are scenarios, not forecasts, FDV, expected payouts, or investment advice. Details and limits are in `data.js` and the snapshot overview.
 
-## Verify the preview
+## Rebuild and verify
 
 ```sh
 node --check dashboard/app.js
 node tests/verify.cjs
+node --test tests/model.test.mjs
+# After obtaining the official sealed snapshot as input/snapshot.json:
+node main.ts --input input --dashboard dashboard --output out-view --prepare
+node tests/offline.mjs out-view
 ```
 
-The repository contains the checked-in output of the Astra model and Gemini's v1 interface with Sora's integration fixes. The original raw input and generator, the separate Neon v2 layout, and browser screenshots are not part of this preview. Local validation covers the data, rank order, and simulated DOM interactions; it does not establish visual acceptance, leaderboard eligibility, or contest submission.
+The repository includes the deterministic Astra generator and Gemini's v1 interface with Sora's integration fixes. Open the generated `out-view/dashboard/index.html` offline to review what the judge's dossier will use. The only intentional data change from the first preview is the disclosed USDD stablecoin context; ranks, estimates, and sealed labels are unchanged. See [backend reproducibility](docs/BACKEND.md) for the official kit, method, validator, and screenshot instructions. The separate Neon v2 layout and actual browser screenshots aren't included. Full mode intentionally refuses to emit a dossier without three authentic screenshots. No contest entry has been made.
+
+Original project source is under the [MIT license](LICENSE); the supplied helper keeps the [upstream license](vendor/LICENSE). The sealed input is provided separately in the official kit.

@@ -1,0 +1,127 @@
+{
+  "provenance": "Category-level editorial copy and method description restored from the pre-existing team preview at ee64bfaa77af5271bd0b4d7bb1d3fc00978093b3. No scored protocol or peer list is stored here.",
+  "categories": {
+    "Basis Trading": [
+      "identify the documented cash and hedge legs and their venue or custodian",
+      "write a flat-price paper case with adverse funding; flag exposure if the hedge cannot be closed. Assess funding reversals and counterparty exposure"
+    ],
+    "CDP": [
+      "identify the collateral or backing, mint rule, redemption rule and reserve disclosures",
+      "trace one hypothetical redemption on a worksheet and flag any dependence on a custodian or oracle. Assess depegs and impaired redemptions"
+    ],
+    "CeDeFi": [
+      "identify the documented cash and hedge legs and their venue or custodian",
+      "write a flat-price paper case with adverse funding; flag exposure if the hedge cannot be closed. Assess funding reversals and counterparty exposure"
+    ],
+    "Chain": [
+      "locate a documented user or developer activity and record which network and role it applies to",
+      "sketch that activity in a local notebook, including failure and exit conditions; no broadcast. Assess network, finality and permission risks"
+    ],
+    "Collateral Markets": [
+      "identify eligible collateral, slashing rules and exit delays from documented terms",
+      "trace one penalty or delayed withdrawal on paper and record the party bearing the loss. Assess slashing, concentration and exit delays"
+    ],
+    "Crypto Card Issuer": [
+      "locate a documented user or developer activity and record which network and role it applies to",
+      "sketch that activity in a local notebook, including failure and exit conditions; no broadcast. Assess network, finality and permission risks"
+    ],
+    "Derivatives": [
+      "identify one documented contract and record its margin rules and funding convention",
+      "write out a paper close under adverse funding; mark results unknown when a fee schedule is missing. Assess liquidation and funding-rate changes"
+    ],
+    "Dexs": [
+      "find a documented pool type and record its fee tier, assets and any eligibility wording",
+      "draw a paper swap and the reverse route; distinguish pool fees, price impact and network fees. Assess slippage and inactive liquidity"
+    ],
+    "Dual-Token Stablecoin": [
+      "identify the collateral or backing, mint rule, redemption rule and reserve disclosures",
+      "trace one hypothetical redemption on a worksheet and flag any dependence on a custodian or oracle. Assess depegs and impaired redemptions"
+    ],
+    "Farm": [
+      "map one named strategy, underlying assets and source of yield from official documentation",
+      "draw a paper entry and exit; record fees, lockups and the first party able to change allocation. Assess strategy losses and withdrawal delays"
+    ],
+    "Governance Incentives": [
+      "locate a documented user or developer activity and record which network and role it applies to",
+      "sketch that activity in a local notebook, including failure and exit conditions; no broadcast. Assess network, finality and permission risks"
+    ],
+    "Indexes": [
+      "find a documented pool type and record its fee tier, assets and any eligibility wording",
+      "draw a paper swap and the reverse route; distinguish pool fees, price impact and network fees. Assess slippage and inactive liquidity"
+    ],
+    "Insurance": [
+      "look up policy wording and record the covered event, exclusions and claim authority",
+      "test one hypothetical loss against the documented exclusions on paper; note who could deny a claim. Assess coverage gaps and claim denial"
+    ],
+    "Interest Rate Derivatives": [
+      "identify one documented contract and record its margin rules and funding convention",
+      "write out a paper close under adverse funding; mark results unknown when a fee schedule is missing. Assess liquidation and funding-rate changes"
+    ],
+    "Lending": [
+      "copy one public supply/borrow pair, collateral factor and liquidation threshold into a paper worksheet",
+      "model a price drop against that threshold; note oracle and liquidation assumptions. Assess liquidation and variable borrowing costs"
+    ],
+    "Leveraged Farming": [
+      "map one named strategy, underlying assets and source of yield from official documentation",
+      "draw a paper entry and exit; record fees, lockups and the first party able to change allocation. Assess strategy losses and withdrawal delays"
+    ],
+    "Liquidity Manager": [
+      "find a documented pool type and record its fee tier, assets and any eligibility wording",
+      "draw a paper swap and the reverse route; distinguish pool fees, price impact and network fees. Assess slippage and inactive liquidity"
+    ],
+    "Onchain Capital Allocator": [
+      "identify one named vault mandate, who can change its allocation and any published cap",
+      "trace one allocation through its underlying market; mark any unreported exposure or exit queue. Assess manager concentration and withdrawal queues"
+    ],
+    "Payments": [
+      "locate a documented user or developer activity and record which network and role it applies to",
+      "sketch that activity in a local notebook, including failure and exit conditions; no broadcast. Assess network, finality and permission risks"
+    ],
+    "Prediction Market": [
+      "record one documented market, eligibility condition and settlement or dispute mechanism",
+      "test a hypothetical disputed settlement on paper; mark the resolution source and outstanding questions. Assess settlement disputes and thin liquidity"
+    ],
+    "RWA": [
+      "read one public asset sheet and record issuer, redemption terms and access restrictions",
+      "trace the stated redemption route on paper; flag missing custody, settlement or eligibility terms. Assess issuer default, restrictions and redemption delays"
+    ],
+    "Restaking": [
+      "identify eligible collateral, slashing rules and exit delays from documented terms",
+      "trace one penalty or delayed withdrawal on paper and record the party bearing the loss. Assess slashing, concentration and exit delays"
+    ],
+    "Risk Curators": [
+      "identify one named vault mandate, who can change its allocation and any published cap",
+      "trace one allocation through its underlying market; mark any unreported exposure or exit queue. Assess manager concentration and withdrawal queues"
+    ],
+    "Stablecoin Wrapper": [
+      "identify the collateral or backing, mint rule, redemption rule and reserve disclosures",
+      "trace one hypothetical redemption on a worksheet and flag any dependence on a custodian or oracle. Assess depegs and impaired redemptions"
+    ],
+    "Staking Pool": [
+      "identify eligible collateral, slashing rules and exit delays from documented terms",
+      "trace one penalty or delayed withdrawal on paper and record the party bearing the loss. Assess slashing, concentration and exit delays"
+    ],
+    "Uncollateralized Lending": [
+      "copy one public supply/borrow pair, collateral factor and liquidation threshold into a paper worksheet",
+      "model a price drop against that threshold; note oracle and liquidation assumptions. Assess liquidation and variable borrowing costs"
+    ],
+    "Yield": [
+      "map one named strategy, underlying assets and source of yield from official documentation",
+      "draw a paper entry and exit; record fees, lockups and the first party able to change allocation. Assess strategy losses and withdrawal delays"
+    ],
+    "Yield Aggregator": [
+      "map one named strategy, underlying assets and source of yield from official documentation",
+      "draw a paper entry and exit; record fees, lockups and the first party able to change allocation. Assess strategy losses and withdrawal delays"
+    ]
+  },
+  "method": {
+    "title": "Peer-anchored market-cap scenario",
+    "formula": "Scenario USD = TVL × pooled median market-cap/TVL × 7-day factor × tracking-age factor.",
+    "peer_method": "Each priced token identity contributes its largest-TVL eligible record. Cap/TVL ratios are clipped at the 5th/95th percentiles. Category and global quantiles are blended on a log scale with local weight n/(n+6); zero category peers means global only. Wrappers, bridge and exchange categories are excluded from comparables.",
+    "growth_method": "1 + clamp(change_7d, −40, +40)/200, where change_7d is in percentage points. Missing: 1.00×.",
+    "age_method": "0.90 + 0.20 × clamp(days since first tracked, 0, 1095)/1095. Missing: 1.00×. First tracking is not an inception date or evidence a token has never existed.",
+    "range_method": "Low/base/high apply pooled 25th/50th/75th peer multiples at identical TVL, growth and age. They are sensitivity cases, not a forecast or confidence interval. Displayed input factors are stored to six decimals before multiplication; ranks use whole dollars.",
+    "eligibility": "A ranked record has both symbol and gecko_id null. The entire official watchlist is preserved. Discovery is below its TVL floor, excludes visible wrappers/bridges/exchanges/version markers and withholds possible namesake families. An above-floor omission is not re-admitted: parentProtocol is absent from the file.",
+    "limitations": "No issue date, launch probability, airdrop entitlement, token supply, fees, revenue or time-series history is supplied. Market cap is not FDV, token price, investment return or a cash payout. Discovery parentage and missing metadata remain unverified; the source is sealed, not live."
+  }
+}

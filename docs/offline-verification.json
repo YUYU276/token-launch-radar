@@ -1,0 +1,11 @@
+{
+  "runtime_assets_in_dashboard": 11,
+  "data_chunks": 9,
+  "largest_chunk_bytes": 53965,
+  "offline_rows": 165,
+  "source_refs_checked": true,
+  "vendor_text_bytes": 65283,
+  "vendor_deterministic": true,
+  "complete_view_sources_fit": true,
+  "dossier_image_source": "kit's own image, format fixture only; no competition screenshots produced"
+}
