@@ -23,4 +23,19 @@ node tests/offline.mjs out-view
 
 The repository includes the deterministic Astra generator and Gemini's v1 interface with Sora's integration fixes. Open the generated `out-view/dashboard/index.html` offline to review what the judge's dossier will use. The only intentional data change from the first preview is the disclosed USDD stablecoin context; ranks, estimates, and sealed labels are unchanged. See [backend reproducibility](docs/BACKEND.md) for the official kit, method, validator, and screenshot instructions. The separate Neon v2 layout and actual browser screenshots aren't included. Full mode intentionally refuses to emit a dossier without three authentic screenshots. No contest entry has been made.
 
+### Capture and package
+
+Take exactly three actual browser captures from the freshly generated `out-view/dashboard/index.html`, using a 1280 × 900 viewport at 1× scale. Save them in the repository’s `screenshots/` directory, without stale captures or fixtures:
+
+1. `01-board.jpg`: the unfiltered list shows **165 Protocols**. This file sorts first and becomes the cover.
+2. `02-detail.jpg`: a real row’s detail is open. For USDD, verify the stablecoin caveat is visible.
+3. `03-filtered.jpg`: the Watchlist filter is active and the list shows **40 Protocols**.
+
+Aim for **350 KiB or less per JPEG** and check legibility. The 512 KiB per-image limit is not a usable budget for all three pictures: if they are each that large, their base64 alone exceeds the **1.5 MiB final dossier** limit. The final build checks the exact combined size.
+
+```sh
+node main.ts --input input --output out-final
+node tests/offline.mjs out-final --dossier
+```
+
 Original project source is under the [MIT license](LICENSE); the supplied helper keeps the [upstream license](vendor/LICENSE). The sealed input is provided separately in the official kit.
